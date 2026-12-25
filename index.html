@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой первый сайт</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #ffffff;
+      color: #111;
+      line-height: 1.6;
+    }
+    .hero {
+      min-height: 70vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 32px 20px;
+    }
+    .hero h1 {
+      font-size: clamp(26px, 6vw, 56px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      max-width: 800px;
+      margin-bottom: 16px;
+      animation: fadeUp 1s ease forwards;
+      opacity: 0;
+    }
+    .hero p {
+      color: #666;
+      font-size: 16px;
+      max-width: 500px;
+      margin-bottom: 28px;
+      animation: fadeUp 1s ease 0.3s forwards;
+      opacity: 0;
+    }
+    .btn {
+      display: inline-block;
+      background: #111;
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      font-size: 15px;
+      animation: fadeUp 1s ease 0.5s forwards;
+      opacity: 0;
+    }
+    .section {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px;
+      border-top: 1px solid #eee;
+    }
+    .section h2 {
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+    .section p, .section li {
+      color: #444;
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+    .section ul { padding-left: 20px; }
+    .card {
+      background: #f7f7f8;
+      border-radius: 14px;
+      padding: 20px;
+      margin-top: 16px;
+    }
+    .card code {
+      background: #e8e8ea;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+    .hidden { display: none; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: #aaa;
+      font-size: 13px;
+      border-top: 1px solid #eee;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <h1>Я же ничего не умею — тогда как я создал этот сайт?</h1>
+    <p>Спойлер: всё началось с одной строчки кода и пары нажатий в браузере.</p>
+    <button class="btn" onclick="document.getElementById('how').classList.remove('hidden'); this.style.display='none';">
+      Показать, как я это сделал
+    </button>
+  </div>
+
+  <div id="how" class="hidden">
+    <div class="section">
+      <h2>Шаг 1. Идея</h2>
+      <p>Я хотел проверить, можно ли сделать сайт, вообще не умея программировать. Оказалось — да, если разбить задачу на шаги и использовать готовые инструменты.</p>
+
+      <h2 style="margin-top:32px;">Шаг 2. Код</h2>
+      <p>Сайт состоит из одного файла <code>index.html</code>. Внутри — HTML (структура), CSS (стили) и чуть-чуть JavaScript (кнопка, которую ты только что нажал).</p>
+      <div class="card">
+        <p>Самое главное, что я понял: <strong>сайт — это просто текст</strong>, который браузер читает и превращает в страницу. Никакой магии.</p>
+      </div>
+
+      <h2 style="margin-top:32px;">Шаг 3. Публикация</h2>
+      <p>Я загрузил файл на GitHub и включил GitHub Pages. Это бесплатный хостинг, который сам раздаёт мой файл по ссылке.</p>
+
+      <h2 style="margin-top:32px;">Что я реально сделал сам</h2>
+      <ul>
+        <li>Придумал идею и текст вопроса</li>
+        <li>Собрал структуру страницы</li>
+        <li>Настроил анимацию появления слов</li>
+        <li>Загрузил файл в репозиторий</li>
+        <li>Включил GitHub Pages и получил ссылку</li>
+      </ul>
+      <p style="margin-top:16px;">Да, код я подсмотрел/сгенерировал, но <strong>понял каждую строчку</strong> и могу объяснить, что она делает. С этого и начинается программирование.</p>
+    </div>
+  </div>
+
+  <footer>
+    Сделано вручную · 2026
+  </footer>
+
+  <script>
+    console.log("Сайт работает. Если ты это видишь — значит, всё получилось.");
+  </script>
+</body>
+</html>
